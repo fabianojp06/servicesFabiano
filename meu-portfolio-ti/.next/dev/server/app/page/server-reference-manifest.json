@@ -1,0 +1,20 @@
+{
+  "node": {
+    "40dce1c2631e874271a4502950648fe7bb6899bb70": {
+      "workers": {
+        "app/page": {
+          "moduleId": "[project]/.next-internal/server/app/page/actions.js { ACTIONS_MODULE0 => \"[project]/src/actions/sendEmail.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "sendContactEmail",
+          "filename": "src/actions/sendEmail.ts"
+        }
+      },
+      "layer": {
+        "app/page": "rsc"
+      },
+      "exportedName": "sendContactEmail",
+      "filename": "src/actions/sendEmail.ts"
+    }
+  },
+  "edge": {}
+}
